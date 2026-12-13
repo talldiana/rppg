@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.idea/
+
+# Datasets are not shared here (large, and licensed for research use only)
+*.zip
+*.avi
+data/
