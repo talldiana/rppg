@@ -1,6 +1,6 @@
 # rPPG: measuring pulse from a webcam
 
-> 🚧 Work in progress. The program finds the face and records the colour signal from the forehead. Next step: turning that signal into a heart rate.
+>  Work still in progress. The program finds the face and records the colour signal from the forehead. Next step: turning that signal into a heart rate.
 
 **Remote photoplethysmography (rPPG)** measures your pulse with an ordinary camera, without touching the skin. I have a background in physiotherapy, and this project is where my medical knowledge meets programming.
 
